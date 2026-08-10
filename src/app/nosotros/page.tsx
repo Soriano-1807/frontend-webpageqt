@@ -26,11 +26,6 @@ const teamMembers = [
     image: "/images/nosotros/QuiropedistaGonzález.jpg",
   },
   {
-    name: "Rafael Meza",
-    role: "Quiropedista",
-    image: "/images/nosotros/QuiropedistaMeza.JPG",
-  },
-  {
     name: "Luis Mora",
     role: "Quiropedista",
     image: "/images/nosotros/QuiropedistaMora.jpg",
@@ -54,11 +49,6 @@ const teamMembers = [
     name: "Deybis Rodríguez",
     role: "Quiropedista",
     image: "/images/nosotros/QuiropedistaRodríguez.jpg",
-  },
-  {
-    name: "Marvin Salcedo",
-    role: "Quiropedista",
-    image: "/images/nosotros/QuiropedistaSalcedo.jpg",
   },
   {
     name: "Carmen Barrios",
