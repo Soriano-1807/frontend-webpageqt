@@ -46,11 +46,6 @@ const teamMembers = [
     image: "/images/nosotros/QuiropedistaRamírez.jpg",
   },
   {
-    name: "Deybis Rodríguez",
-    role: "Quiropedista",
-    image: "/images/nosotros/QuiropedistaRodríguez.jpg",
-  },
-  {
     name: "Carmen Barrios",
     role: "Coordinadora de Operaciones",
     image: "/images/nosotros/carmen.jpg",
